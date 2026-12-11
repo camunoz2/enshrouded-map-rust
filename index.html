@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Embervale Notes</title>
+  </head>
+  <body>
+    <div id="app">
+      <header id="bar">
+        <div id="tally">
+          <span id="tally-found">0</span>
+          <span id="tally-rest">of 0 lore notes found</span>
+        </div>
+      </header>
+
+      <aside id="sidebar">
+        <div class="search">
+          <input id="search" type="search" placeholder="Search notes, places, your notes" autocomplete="off" />
+          <label class="check"><input type="checkbox" id="hide-found" /> Hide what I've found</label>
+        </div>
+        <section id="results" hidden></section>
+        <section id="nearest"></section>
+        <section id="categories"></section>
+        <footer id="sidebar-foot">
+          <div class="foot-actions">
+            <button id="btn-export" class="link">Back up progress</button>
+            <button id="btn-import" class="link">Restore backup</button>
+            <button id="btn-reseed" class="link">Reload wiki data</button>
+          </div>
+          <p class="credit">
+            Map and markers from the
+            <a href="https://enshrouded.wiki.gg/wiki/Map" data-external>Enshrouded Wiki</a>, CC BY-SA 4.0.
+          </p>
+        </footer>
+      </aside>
+
+      <main id="map"></main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

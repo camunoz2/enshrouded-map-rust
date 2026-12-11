@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Embervale Notes: a lore page on a dark map, marked by an ember pin. -->
+  <defs>
+    <radialGradient id="bg" cx="38%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#3b3a33"/>
+      <stop offset=".55" stop-color="#22211c"/>
+      <stop offset="1" stop-color="#121210"/>
+    </radialGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6ecd2"/>
+      <stop offset="1" stop-color="#d9c79f"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3c867"/>
+      <stop offset="1" stop-color="#b9761f"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff2c4"/>
+      <stop offset=".5" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#e2562a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff9a3c" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+    <clipPath id="tile"><rect x="32" y="32" width="960" height="960" rx="216"/></clipPath>
+  </defs>
+
+  <rect x="32" y="32" width="960" height="960" rx="216" fill="url(#bg)"/>
+
+  <!-- faint map contour lines -->
+  <g clip-path="url(#tile)" fill="none" stroke="#8fae9f" stroke-opacity=".14" stroke-width="6">
+    <path d="M-20 260c140-60 260 40 400-10s220-150 380-90 220 40 300 0"/>
+    <path d="M-20 380c160-40 250 70 410 20s230-140 390-70 200 50 280 20"/>
+    <path d="M-20 880c150-70 280 10 420-40s240-120 380-60 180 30 280 0"/>
+    <path d="M-20 980c160-50 270 20 430-20s230-100 380-50 200 30 270 10"/>
+  </g>
+
+  <!-- the lore page, slightly tilted -->
+  <g transform="rotate(-8 470 540)" filter="url(#shadow)">
+    <path d="M250 230h360l110 110v470a30 30 0 0 1-30 30H250a30 30 0 0 1-30-30V260a30 30 0 0 1 30-30z" fill="url(#paper)"/>
+    <path d="M610 230v80a30 30 0 0 0 30 30h80z" fill="#c4ad7d"/>
+    <g stroke="#7a6a4d" stroke-width="22" stroke-linecap="round" opacity=".75">
+      <path d="M300 420h300"/>
+      <path d="M300 500h340"/>
+      <path d="M300 580h260"/>
+      <path d="M300 660h320"/>
+    </g>
+    <path d="M300 340h200" stroke="#5d4f37" stroke-width="30" stroke-linecap="round"/>
+  </g>
+
+  <!-- ember pin -->
+  <circle cx="704" cy="610" r="250" fill="url(#glow)"/>
+  <g filter="url(#shadow)">
+    <path d="M704 420c-112 0-196 84-196 192 0 148 196 352 196 352s196-204 196-352c0-108-84-192-196-192z"
+          fill="url(#pin)" stroke="#5a3a12" stroke-width="10"/>
+    <circle cx="704" cy="606" r="112" fill="#2a1d10"/>
+    <path d="M704 506c26 42 74 74 74 130 0 44-33 76-74 76s-74-32-74-76c0-32 18-54 36-74 4 24 16 38 32 44-8-34 0-66 6-100z"
+          fill="url(#flame)"/>
+  </g>
+
+  <rect x="32" y="32" width="960" height="960" rx="216" fill="none" stroke="#e8b64c" stroke-opacity=".3" stroke-width="12"/>
+</svg>

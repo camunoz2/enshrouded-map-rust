@@ -1,0 +1,25 @@
+{
+  "name": "enshrouded-map",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "tauri": "tauri",
+    "import-wiki": "cargo run --release -p import-wiki"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "@tauri-apps/plugin-opener": "^2.7.3",
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/leaflet": "^1.9.23",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

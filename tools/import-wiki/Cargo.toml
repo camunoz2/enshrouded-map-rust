@@ -1,0 +1,15 @@
+[package]
+name = "import-wiki"
+version = "0.1.0"
+edition = "2021"
+description = "Downloads the Embervale map and markers from enshrouded.wiki.gg and builds tiles + seed.json"
+publish = false
+
+[dependencies]
+enshrouded-core = { path = "../../crates/core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = "1"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+rayon = "1"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }

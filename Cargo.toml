@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = ["crates/core", "tools/import-wiki", "src-tauri"]
+# src-tauri needs the WebKitGTK system libraries on Linux; keep it out of plain
+# `cargo build` / `cargo test` so the core crate and the importer build anywhere.
+default-members = ["crates/core", "tools/import-wiki"]
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"

@@ -1,0 +1,14 @@
+/target
+/node_modules
+/dist
+/src-tauri/target
+/src-tauri/gen
+
+# Downloaded from enshrouded.wiki.gg by tools/import-wiki.
+# Marker data is CC BY-SA 4.0; map art belongs to the game's developer.
+# Personal use only: keep it out of public repos.
+/data/raw
+/data/seed.json
+/public/tiles
+/public/icons
+/data/preview.png
